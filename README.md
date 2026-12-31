@@ -43,7 +43,7 @@
 **You need** [Node.js 18+](https://nodejs.org) and [Python 3.10+](https://www.python.org/downloads/).
 
 ```bash
-git clone https://github.com/debra-builds-for-good/signal-desk.git
+git clone https://github.com/debra-toranska/signal-desk.git
 cd signal-desk
 npm start
 ```
